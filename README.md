@@ -1,16 +1,17 @@
-## Hi there 👋
+# Lucas Gutierrez Mota
 
-<!--
-**lucasaguti/lucasaguti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.S. Finance candidate at the University of South Florida focused on credit analysis, capital markets, data analysis, and risk-focused workflow tools.
 
-Here are some ideas to get you started:
+## Current focus
+- Building a public-company credit underwriting workbench using SEC filing data
+- Applying Python and data analysis to financial, market, and operational-risk questions
+- Developing projects at the intersection of finance, data, and decision-support workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected areas
+- Credit analysis and public-company underwriting
+- Operational disruption detection
+- Data pipelines and research workflows
+- Web development and automation
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/lucas-gutierrez-mota/
